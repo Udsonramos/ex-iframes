@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iframe</title>
+    <style>
+        iframe {
+            height: 500px;
+            width: 500px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Testando o uso de iframes</h1>
+    <p>
+        Acessando o site do
+
+        <iframe src="https://www.cursoemvideo.com" frameborder="0" scrolling="auto"><a href="https://www.cursoemvideo.com">Curso em vídeo</a></iframe>
+
+        <!--Tamanho padrão do iframe: 300x150px-->
+
+        <!--Alguns navegadores ou mobile não funciona o iframe, então ele não aparece, mas o conteúdo entre as tags aparece, que no caso, seria o link do curso em video que está na tag <a>.-->
+
+        <!--a declaração scrolling define se vamos ter barra de rolagem ou não no iframe.
+        - auto: padrão mesmo sem a declaração.
+        - yes: força a ter uma barra de rolagem
+        - no: remove a barra de rolagem mesmo se tiver continuidade.
+        -->
+
+        para aprender a programar.
+    </p>
+    <!--
+    iframes são os inline-frames. Basicamente você importa um site com uma aba para o seu HTML.
+    inline é pq a tag é um inline block.
+    -->
+</body>
+</html>
